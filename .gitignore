@@ -1,0 +1,22 @@
+# ROS 2 Build artifacts
+build/
+install/
+log/
+
+# VS Code IntelliSense database (very large)
+.vscode/browse.vc.db
+.vscode/browse.vc.db-*
+.vscode/.browse.VC.db*
+
+# Compiled files
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/ipch/
+*.swp
+*.swo
+*~
+
+# Symbolic links
+compile_commands.json
