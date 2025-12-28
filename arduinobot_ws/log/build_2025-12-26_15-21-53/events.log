@@ -1,0 +1,91 @@
+[0.000000] (-) TimerEvent: {}
+[0.000157] (arduinobot_cpp_examples) JobQueued: {'identifier': 'arduinobot_cpp_examples', 'dependencies': OrderedDict()}
+[0.000187] (arduinobot_cpp_examples) JobStarted: {'identifier': 'arduinobot_cpp_examples'}
+[0.004318] (arduinobot_cpp_examples) JobProgress: {'identifier': 'arduinobot_cpp_examples', 'progress': 'cmake'}
+[0.004614] (arduinobot_cpp_examples) JobProgress: {'identifier': 'arduinobot_cpp_examples', 'progress': 'build'}
+[0.005066] (arduinobot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples', '--', '-j12', '-l12'], 'cwd': '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'aditya'), ('MATHEMATICA_HOME', '/usr/local/Wolfram/Wolfram/14.3'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aditya'), ('OLDPWD', '/home/aditya'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1453'), ('SYSTEMD_EXEC_PID', '1794'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '184773'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aditya'), ('JOURNAL_STREAM', '8:17075'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aditya'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aditya/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/aditya/Desktop/MyCode/iitm_intern/ardupilot/Tools/autotest'), ('SESSION_MANAGER', 'local/aditya-Victus-by-HP-Gaming-Laptop-15-fa1xxx:@/tmp/.ICE-unix/1599,unix/aditya-Victus-by-HP-Gaming-Laptop-15-fa1xxx:/tmp/.ICE-unix/1599'), ('INVOCATION_ID', '40d586da60f2470da7d907501ff9be70'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.PND6H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('IGN_GAZEBO_SYSTEM_PLUGIN_PATH', '/path/to/workspace/src:'), ('TERMINATOR_UUID', 'urn:uuid:03951e9c-c2e0-440c-9eba-7406d488dc21'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples:/opt/ros/humble')]), 'shell': False}
+[0.038654] (arduinobot_cpp_examples) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target simple_subscriber\x1b[0m\n'}
+[0.049132] (arduinobot_cpp_examples) StdoutLine: {'line': b'[ 50%] Built target simple_publisher\n'}
+[0.052624] (arduinobot_cpp_examples) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o\x1b[0m\n'}
+[0.099538] (-) TimerEvent: {}
+[0.199843] (-) TimerEvent: {}
+[0.300187] (-) TimerEvent: {}
+[0.400520] (-) TimerEvent: {}
+[0.500908] (-) TimerEvent: {}
+[0.601308] (-) TimerEvent: {}
+[0.701771] (-) TimerEvent: {}
+[0.802135] (-) TimerEvent: {}
+[0.902637] (-) TimerEvent: {}
+[1.003033] (-) TimerEvent: {}
+[1.103354] (-) TimerEvent: {}
+[1.203664] (-) TimerEvent: {}
+[1.304010] (-) TimerEvent: {}
+[1.404346] (-) TimerEvent: {}
+[1.504713] (-) TimerEvent: {}
+[1.605101] (-) TimerEvent: {}
+[1.705490] (-) TimerEvent: {}
+[1.805762] (-) TimerEvent: {}
+[1.906051] (-) TimerEvent: {}
+[2.006344] (-) TimerEvent: {}
+[2.106610] (-) TimerEvent: {}
+[2.206900] (-) TimerEvent: {}
+[2.307189] (-) TimerEvent: {}
+[2.407566] (-) TimerEvent: {}
+[2.507878] (-) TimerEvent: {}
+[2.608280] (-) TimerEvent: {}
+[2.708795] (-) TimerEvent: {}
+[2.809307] (-) TimerEvent: {}
+[2.909674] (-) TimerEvent: {}
+[3.010049] (-) TimerEvent: {}
+[3.110401] (-) TimerEvent: {}
+[3.210752] (-) TimerEvent: {}
+[3.311074] (-) TimerEvent: {}
+[3.411399] (-) TimerEvent: {}
+[3.511692] (-) TimerEvent: {}
+[3.611968] (-) TimerEvent: {}
+[3.712283] (-) TimerEvent: {}
+[3.812592] (-) TimerEvent: {}
+[3.912972] (-) TimerEvent: {}
+[4.013317] (-) TimerEvent: {}
+[4.113748] (-) TimerEvent: {}
+[4.214058] (-) TimerEvent: {}
+[4.314362] (-) TimerEvent: {}
+[4.414731] (-) TimerEvent: {}
+[4.514979] (-) TimerEvent: {}
+[4.615250] (-) TimerEvent: {}
+[4.715611] (-) TimerEvent: {}
+[4.815972] (-) TimerEvent: {}
+[4.916336] (-) TimerEvent: {}
+[5.016614] (-) TimerEvent: {}
+[5.116976] (-) TimerEvent: {}
+[5.174648] (arduinobot_cpp_examples) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable simple_subscriber\x1b[0m\n'}
+[5.217101] (-) TimerEvent: {}
+[5.317585] (-) TimerEvent: {}
+[5.414644] (arduinobot_cpp_examples) StdoutLine: {'line': b'[100%] Built target simple_subscriber\n'}
+[5.417662] (-) TimerEvent: {}
+[5.424902] (arduinobot_cpp_examples) CommandEnded: {'returncode': 0}
+[5.425330] (arduinobot_cpp_examples) JobProgress: {'identifier': 'arduinobot_cpp_examples', 'progress': 'install'}
+[5.431643] (arduinobot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples'], 'cwd': '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'aditya'), ('MATHEMATICA_HOME', '/usr/local/Wolfram/Wolfram/14.3'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aditya'), ('OLDPWD', '/home/aditya'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1453'), ('SYSTEMD_EXEC_PID', '1794'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '184773'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aditya'), ('JOURNAL_STREAM', '8:17075'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aditya'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aditya/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/aditya/Desktop/MyCode/iitm_intern/ardupilot/Tools/autotest'), ('SESSION_MANAGER', 'local/aditya-Victus-by-HP-Gaming-Laptop-15-fa1xxx:@/tmp/.ICE-unix/1599,unix/aditya-Victus-by-HP-Gaming-Laptop-15-fa1xxx:/tmp/.ICE-unix/1599'), ('INVOCATION_ID', '40d586da60f2470da7d907501ff9be70'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.PND6H3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('IGN_GAZEBO_SYSTEM_PLUGIN_PATH', '/path/to/workspace/src:'), ('TERMINATOR_UUID', 'urn:uuid:03951e9c-c2e0-440c-9eba-7406d488dc21'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples:/opt/ros/humble')]), 'shell': False}
+[5.438549] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.438712] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_publisher\n'}
+[5.439323] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_publisher" to ""\n'}
+[5.439374] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_subscriber\n'}
+[5.441337] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Set runtime path of "/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_subscriber" to ""\n'}
+[5.441379] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/arduinobot_cpp_examples\n'}
+[5.441410] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/arduinobot_cpp_examples\n'}
+[5.441442] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.sh\n'}
+[5.441496] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.dsv\n'}
+[5.441523] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.sh\n'}
+[5.441551] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.dsv\n'}
+[5.441580] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.bash\n'}
+[5.441608] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.sh\n'}
+[5.441635] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.zsh\n'}
+[5.441662] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.dsv\n'}
+[5.441702] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.dsv\n'}
+[5.441750] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/packages/arduinobot_cpp_examples\n'}
+[5.441783] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig.cmake\n'}
+[5.441813] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig-version.cmake\n'}
+[5.441840] (arduinobot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.xml\n'}
+[5.443023] (arduinobot_cpp_examples) CommandEnded: {'returncode': 0}
+[5.454580] (arduinobot_cpp_examples) JobEnded: {'identifier': 'arduinobot_cpp_examples', 'rc': 0}
+[5.455022] (-) EventReactorShutdown: {}

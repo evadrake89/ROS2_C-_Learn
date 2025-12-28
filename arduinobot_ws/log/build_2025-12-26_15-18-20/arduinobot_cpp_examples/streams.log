@@ -1,0 +1,33 @@
+[0.006s] Invoking command in '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples -- -j12 -l12
+[0.024s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.101s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.117s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.119s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.122s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.127s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.134s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.152s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.153s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.215s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.246s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.287s] -- Added test 'lint_cmake' to check CMake code style
+[0.287s] -- Added test 'uncrustify' to check C / C++ code style
+[0.287s] -- Configured uncrustify additional arguments: 
+[0.287s] -- Added test 'xmllint' to check XML markup files
+[0.287s] -- Configuring done
+[0.294s] -- Generating done
+[0.296s] -- Build files have been written to: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples
+[0.316s] [35m[1mConsolidate compiler generated dependencies of target simple_publisher[0m
+[0.323s] [ 25%] [32mBuilding CXX object CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o[0m
+[0.331s] [ 50%] [32mBuilding CXX object CMakeFiles/simple_publisher.dir/src/simple_publisher.cpp.o[0m
+[0.429s] [01m[K/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/src/arduinobot_cpp_examples/src/simple_subscriber.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msgs/string.hpp: No such file or directory
+[0.429s]     2 | #include [01;31m[K<std_msgs/msgs/string.hpp>[m[K
+[0.430s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.430s] compilation terminated.
+[0.434s] gmake[2]: *** [CMakeFiles/simple_subscriber.dir/build.make:76: CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o] Error 1
+[0.434s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/simple_subscriber.dir/all] Error 2
+[0.434s] gmake[1]: *** Waiting for unfinished jobs....
+[2.769s] [ 75%] [32m[1mLinking CXX executable simple_publisher[0m
+[2.891s] [ 75%] Built target simple_publisher
+[2.892s] gmake: *** [Makefile:146: all] Error 2
+[2.894s] Invoked command in '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples -- -j12 -l12

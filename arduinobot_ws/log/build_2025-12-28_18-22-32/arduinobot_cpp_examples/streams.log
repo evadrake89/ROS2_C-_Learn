@@ -1,0 +1,26 @@
+[0.007s] Invoking command in '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples -- -j12 -l12
+[0.050s] [ 33%] Built target simple_subscriber
+[0.052s] [ 66%] Built target simple_parameter
+[0.053s] [100%] Built target simple_publisher
+[0.068s] Invoked command in '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples -- -j12 -l12
+[0.069s] Invoking command in '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples
+[0.075s] -- Install configuration: ""
+[0.075s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_publisher
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_subscriber
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/lib/arduinobot_cpp_examples/simple_parameter
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/arduinobot_cpp_examples
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/arduinobot_cpp_examples
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.sh
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/ament_prefix_path.dsv
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.sh
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/environment/path.dsv
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.bash
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.sh
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.zsh
+[0.076s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/local_setup.dsv
+[0.077s] -- Installing: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.dsv
+[0.077s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/ament_index/resource_index/packages/arduinobot_cpp_examples
+[0.077s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig.cmake
+[0.077s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/cmake/arduinobot_cpp_examplesConfig-version.cmake
+[0.077s] -- Up-to-date: /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/install/arduinobot_cpp_examples/share/arduinobot_cpp_examples/package.xml
+[0.078s] Invoked command in '/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/build/arduinobot_cpp_examples
