@@ -1,8 +1,0 @@
-[01m[K/home/aditya/Desktop/MyCode/ROS2_Learn_C++/arduinobot_ws/src/arduinobot_cpp_examples/src/simple_subscriber.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msgs/string.hpp: No such file or directory
-    2 | #include [01;31m[K<std_msgs/msgs/string.hpp>[m[K
-      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
-compilation terminated.
-gmake[2]: *** [CMakeFiles/simple_subscriber.dir/build.make:76: CMakeFiles/simple_subscriber.dir/src/simple_subscriber.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/simple_subscriber.dir/all] Error 2
-gmake[1]: *** Waiting for unfinished jobs....
-gmake: *** [Makefile:146: all] Error 2
